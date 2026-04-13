@@ -10,9 +10,10 @@
 //       result.push(sorted[left++]);
 //     } else {
 //       result.push(sorted[left])
+//       break;
+//     }
 //     }
 //     return result;
-//     }
 // }
 // console.log(rearrange([3, 1, 4, 1, 5, 9, 2]));
 
